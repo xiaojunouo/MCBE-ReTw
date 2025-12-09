@@ -1,11 +1,10 @@
 {
     "format_version": 2,
     "header": {
-        "description":"1.Ver5.1翻譯了1.21.130.22內容
-      2.修正建立新世界敘述",
+        "description":"1.Ver5.2翻譯了1.21.130.28內容",
         "name": "Mc基岩版的繁體中文修正資源包",
         "uuid": "1457cb0c-12e8-4cfb-b647-68ca8a0116b1",
-        "version": [5, 1, 0],
+        "version": [5, 2, 0],
         "platform_locked" : false,
         "min_engine_version": [1, 21, 0]
     },
@@ -14,7 +13,7 @@
             "description": "繁體中文修正資源包",
             "type": "resources",
             "uuid": "c3374f5c-5acd-466d-9f89-4d05e0f5f6db",
-            "version": [5, 1, 0]
+            "version": [5, 2, 0]
         }
     ]
 }
